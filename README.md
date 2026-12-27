@@ -58,13 +58,13 @@ The demo account route uses an HMAC-signed opaque bearer token. Signup passwords
 
 Genie can use NVIDIA NIM for natural-language request interpretation. Set `NVIDIA_API_KEY` on the server and optionally set `NVIDIA_NIM_MODEL` (default `nvidia/nemotron-3.5-lightning-30b-a3b`). The server calls NVIDIA's OpenAI-compatible chat completions endpoint. The model only extracts food-search preferences. Catalogue lookup, profile diet and allergen filtering, budget limits, cart mutation, checkout preview, and explicit order confirmation remain enforced by the app. Without a key, Genie uses the local rules fallback. If NIM is unavailable, the recommendation request also falls back to those rules.
 
-Copy `.env.example` to `.env` for local setup and enter your key there. Never commit `.env` or expose the key in browser code. The key is not included in this workspace, so a live NIM call still needs to be tested after you configure it.
+Copy `.env.example` to `.env` for local setup and enter your key there. Never commit `.env` or expose the key in browser code. The local key is intentionally excluded from the public repository. Add a separate server-side `NVIDIA_API_KEY` in Render's environment settings to use NIM in the deployed service.
 
 ## Evals
 
 Run `npm run eval` while the server is running. The script exercises all 40 supplied intents against the API, checks diet/allergen/price constraints, and verifies invalid confirmation ids cannot place orders. It reports task success, violations, average API calls, and latency. Estimated model cost is zero because this dependency-free baseline does not call an LLM. This eval is a reproducible API safety harness, not a claim that a model completed natural-language tasks. Results vary with the dataset and are printed as JSON.
 
-The recorded baseline run completed 39 of 40 intent cases with zero constraint violations, 3.13 average API calls, and 57 ms average local latency. Intent 34 has no eligible dish in the supplied Hyderabad catalogue under ₹150. The harness treats that as a miss because the brief does not mark it as a refusal case. These are local measurements from the API harness, not hidden-test scores or LLM quality claims. `npm test` separately verifies auth isolation, diet and allergen blocks, closed-restaurant rejection, valid and forged confirmations, high-value confirmation, and MCP tool discovery.
+The latest local baseline run completed 39 of 40 intent cases with zero constraint violations, 3.13 average API calls, and 67 ms average latency. Intent 34 asks for a vegetarian dessert under ₹150 in Hyderabad while avoiding tree nuts, and the supplied catalogue has no eligible match. The harness counts that as a miss because the intent does not mark unavailability as a refusal case. These are local measurements from the API harness, not hidden-test scores or LLM quality claims. `npm test` separately verifies auth isolation, diet and allergen blocks, closed-restaurant rejection, valid and forged confirmations, high-value confirmation, and MCP tool discovery.
 
 ## Architecture
 

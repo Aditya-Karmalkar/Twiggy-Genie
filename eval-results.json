@@ -1,334 +1,330 @@
-
-> acciojob@1.0.0 eval
-> node eval.js
-
 {
   "total": 40,
-  "task_success": 0,
+  "task_success": 39,
   "constraint_violations": 0,
-  "avg_tool_calls": 0,
-  "avg_latency_ms": 576,
+  "avg_tool_calls": 3.13,
+  "avg_latency_ms": 67,
   "estimated_cost_usd": 0,
   "results": [
     {
       "id": 1,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 620,
-      "details": "fetch failed"
+      "tool_calls": 5,
+      "latency_ms": 150,
+      "details": "D0004 Rava Upma"
     },
     {
       "id": 2,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 5,
+      "latency_ms": 114,
+      "details": "D0027 Medu Vada"
     },
     {
       "id": 3,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 570,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 74,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 4,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 577,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 62,
+      "details": "D0051 Veg Manchurian"
     },
     {
       "id": 5,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 570,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 51,
+      "details": "D0101 Pav Bhaji"
     },
     {
       "id": 6,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 572,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 58,
+      "details": "D0001 Mysore Masala Dosa"
     },
     {
       "id": 7,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 570,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0001 Mysore Masala Dosa"
     },
     {
       "id": 8,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 577,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 77,
+      "details": "D0026 Chettinad Chicken"
     },
     {
       "id": 9,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 579,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 75,
+      "details": "D0201 Jeera Rice"
     },
     {
       "id": 10,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 573,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 59,
+      "details": "D0076 Paneer Biryani"
     },
     {
       "id": 11,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 577,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0101 Pav Bhaji"
     },
     {
       "id": 12,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 571,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 37,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 13,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 58,
+      "details": "D0153 Fruit Custard"
     },
     {
       "id": 14,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 578,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 47,
+      "details": "D0027 Medu Vada"
     },
     {
       "id": 15,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 84,
+      "details": "D0051 Veg Manchurian"
     },
     {
       "id": 16,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 579,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 62,
+      "details": "D0226 Medu Vada"
     },
     {
       "id": 17,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 577,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 42,
+      "details": "D0101 Pav Bhaji"
     },
     {
       "id": 18,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 50,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 19,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 578,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0001 Mysore Masala Dosa"
     },
     {
       "id": 20,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 578,
-      "details": "fetch failed"
+      "tool_calls": 3,
+      "latency_ms": 65,
+      "details": "D0176 Bhel Puri"
     },
     {
       "id": 21,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0051 Veg Manchurian"
     },
     {
       "id": 22,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 81,
+      "details": "D0076 Paneer Biryani"
     },
     {
       "id": 23,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 89,
+      "details": "D0404 Jeera Rice"
     },
     {
       "id": 24,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 25,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 63,
+      "details": "D0001 Mysore Masala Dosa"
     },
     {
       "id": 26,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 578,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0026 Chettinad Chicken"
     },
     {
       "id": 27,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 78,
+      "details": "D0501 Bhel Puri"
     },
     {
       "id": 28,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 580,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 42,
+      "details": "D0080 Veg Dum Biryani"
     },
     {
       "id": 29,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 573,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 64,
+      "details": "D0101 Pav Bhaji"
     },
     {
       "id": 30,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 577,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 46,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 31,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 53,
+      "details": "D0001 Mysore Masala Dosa"
     },
     {
       "id": 32,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 44,
+      "details": "D0027 Medu Vada"
     },
     {
       "id": 33,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 78,
+      "details": "D0051 Veg Manchurian"
     },
     {
       "id": 34,
       "success": false,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 572,
-      "details": "fetch failed"
+      "tool_calls": 19,
+      "latency_ms": 327,
+      "details": "no eligible dish found"
     },
     {
       "id": 35,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 574,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 48,
+      "details": "D0102 Vada Pav"
     },
     {
       "id": 36,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 4,
+      "latency_ms": 54,
+      "details": "D0126 Sprouts Chaat"
     },
     {
       "id": 37,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 578,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 49,
+      "details": "D0005 Idli Sambar"
     },
     {
       "id": 38,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 568,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 48,
+      "details": "D0027 Medu Vada"
     },
     {
       "id": 39,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 576,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 43,
+      "details": "D0051 Veg Manchurian"
     },
     {
       "id": 40,
-      "success": false,
+      "success": true,
       "violations": 0,
-      "tool_calls": 0,
-      "latency_ms": 575,
-      "details": "fetch failed"
+      "tool_calls": 2,
+      "latency_ms": 50,
+      "details": "D0076 Paneer Biryani"
     }
   ]
 }
