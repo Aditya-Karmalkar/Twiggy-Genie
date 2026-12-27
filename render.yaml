@@ -3,22 +3,14 @@ services:
     name: twiggy-genie
     runtime: node
     region: singapore
-    plan: 0.5c-512mb
+    plan: free
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /health
-    disk:
-      name: twiggy-state
-      mountPath: /var/data
-      sizeGB: 5
     envVars:
       - key: NODE_ENV
         value: production
-      - key: TWIGGY_DATA_FILE
-        value: /var/data/twiggy-state.json
       - key: TWIGGY_SECRET
         generateValue: true
-      - key: NVIDIA_API_KEY
-        sync: false
       - key: NVIDIA_NIM_MODEL
         value: nvidia/nemotron-3.5-lightning-30b-a3b
