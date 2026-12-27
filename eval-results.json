@@ -1,0 +1,334 @@
+
+> acciojob@1.0.0 eval
+> node eval.js
+
+{
+  "total": 40,
+  "task_success": 0,
+  "constraint_violations": 0,
+  "avg_tool_calls": 0,
+  "avg_latency_ms": 576,
+  "estimated_cost_usd": 0,
+  "results": [
+    {
+      "id": 1,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 620,
+      "details": "fetch failed"
+    },
+    {
+      "id": 2,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 3,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 570,
+      "details": "fetch failed"
+    },
+    {
+      "id": 4,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 577,
+      "details": "fetch failed"
+    },
+    {
+      "id": 5,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 570,
+      "details": "fetch failed"
+    },
+    {
+      "id": 6,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 572,
+      "details": "fetch failed"
+    },
+    {
+      "id": 7,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 570,
+      "details": "fetch failed"
+    },
+    {
+      "id": 8,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 577,
+      "details": "fetch failed"
+    },
+    {
+      "id": 9,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 579,
+      "details": "fetch failed"
+    },
+    {
+      "id": 10,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 573,
+      "details": "fetch failed"
+    },
+    {
+      "id": 11,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 577,
+      "details": "fetch failed"
+    },
+    {
+      "id": 12,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 571,
+      "details": "fetch failed"
+    },
+    {
+      "id": 13,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 14,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 578,
+      "details": "fetch failed"
+    },
+    {
+      "id": 15,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 16,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 579,
+      "details": "fetch failed"
+    },
+    {
+      "id": 17,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 577,
+      "details": "fetch failed"
+    },
+    {
+      "id": 18,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 19,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 578,
+      "details": "fetch failed"
+    },
+    {
+      "id": 20,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 578,
+      "details": "fetch failed"
+    },
+    {
+      "id": 21,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 22,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 23,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 24,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 25,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 26,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 578,
+      "details": "fetch failed"
+    },
+    {
+      "id": 27,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 28,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 580,
+      "details": "fetch failed"
+    },
+    {
+      "id": 29,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 573,
+      "details": "fetch failed"
+    },
+    {
+      "id": 30,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 577,
+      "details": "fetch failed"
+    },
+    {
+      "id": 31,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 32,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 33,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 34,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 572,
+      "details": "fetch failed"
+    },
+    {
+      "id": 35,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 574,
+      "details": "fetch failed"
+    },
+    {
+      "id": 36,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    },
+    {
+      "id": 37,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 578,
+      "details": "fetch failed"
+    },
+    {
+      "id": 38,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 568,
+      "details": "fetch failed"
+    },
+    {
+      "id": 39,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 576,
+      "details": "fetch failed"
+    },
+    {
+      "id": 40,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 575,
+      "details": "fetch failed"
+    }
+  ]
+}
